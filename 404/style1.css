@@ -1,0 +1,171 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+body.custom-404-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  margin: 0;
+}
+
+.page-404-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.frame {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.content-container {
+  display: flex;
+  align-items: center;
+  gap: 73px;
+  width: 100%;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex: 1;
+}
+
+.text-wrapper {
+  font-family: "Rubik", Helvetica;
+  font-weight: 700;
+  color: #4888d0;
+  font-size: 156px;
+  line-height: 1;
+  margin: 0;
+}
+
+.text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.text-wrapper-2 {
+  font-family: "Rubik", Helvetica;
+  font-weight: 500;
+  font-size: 48px;
+  color: #000000;
+  margin: 0;
+}
+
+.p {
+  font-family: "Rubik", Helvetica;
+  font-weight: 400;
+  font-size: 24px;
+  color: #000000;
+  margin: 0;
+}
+
+.links-container {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.link {
+  font-family: "Rubik", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 22px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+.link:hover {
+  color: #4888d0;
+}
+
+.img {
+  max-width: 549.24px;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 549.24/520.45;
+  object-fit: contain;
+  transform: rotate(50deg);
+}
+
+/* Адаптивность для планшетов */
+@media (max-width: 1199px) {
+  .content-container {
+    gap: 40px;
+  }
+  
+  .text-wrapper {
+    font-size: 120px;
+  }
+  
+  .text-wrapper-2 {
+    font-size: 36px;
+  }
+  
+  .p {
+    font-size: 20px;
+  }
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 1199px) {
+  .content-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .text-wrapper {
+    font-size: 100px;
+  }
+  
+  .text-wrapper-2 {
+    font-size: 32px;
+  }
+  
+  .p {
+    font-size: 18px;
+  }
+  
+  .links-container {
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .img {
+    order: -1;
+    max-width: 200px;
+    transform: rotate(50deg);
+  }
+}
+
+/* Адаптивность для маленьких мобильных */
+@media (max-width: 480px) {
+  .text-wrapper {
+    font-size: 80px;
+  }
+  
+  .text-wrapper-2 {
+    font-size: 28px;
+  }
+  
+  .p {
+    font-size: 16px;
+  }
+  
+  .links-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .link {
+    font-size: 18px;
+  }
+}

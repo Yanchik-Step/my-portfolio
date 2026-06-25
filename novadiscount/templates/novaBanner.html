@@ -1,0 +1,46 @@
+<div id="discountOverlay">
+  <div id="specialDiscountBanner">
+    <span id="H1"></span>
+    <span id="bannerMessage1"></span>
+    <span id="bannerMessage2"></span>
+    <button id="bannerClose" class="btn js-add-button btn-theme">Закрыть</button>
+  </div>
+</div>
+
+<script>
+
+    (function() {
+try {
+
+    if(localStorage.getItem("bannerShown") !== "1") {
+
+      if(document.cookie.includes("discount_id")) {
+
+        const overlay = document.getElementById("discountOverlay");
+         const banner = document.getElementById("specialDiscountBanner");
+         const message1 = document.getElementById("bannerMessage1");
+         const message2 = document.getElementById("bannerMessage2");
+         const h1 = document.getElementById("H1");
+         const discount = 15;
+
+         h1.textContent = "Поздравляем!";
+         message1.textContent = "Вы получили скидку " + discount + "% за переход сайта Nova.";
+         message2.textContent = "Финальная стоимость заказа отобразится в корзине.";
+         overlay.style.display = "block";
+         banner.style.display = "block";
+
+         document.getElementById("bannerClose").addEventListener("click", function() {
+            overlay.style.display = "none";
+            banner.style.display = "none";
+         });
+
+         localStorage.setItem("bannerShown", "1", 3);
+      }
+      
+} catch (error) {
+         console.log("Ошибка JS плагина novaDicsount: " , error.message);
+   }
+}
+) ();
+
+</script>

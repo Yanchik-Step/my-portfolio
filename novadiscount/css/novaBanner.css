@@ -1,0 +1,51 @@
+
+html body #discountOverlay {
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  z-index: 9998;
+}
+
+
+html body #specialDiscountBanner {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 20px 40px;
+  max-width: 600px;
+  width: calc(100% - 40px);
+  border-radius: 12px;
+  box-shadow: 0px, 8px, 24px, rgba(0, 0, 0, 0.2);
+  text-align: center;
+  display: none;
+  z-index: 9999;
+  font-family: inherit;
+}
+
+#bannerMessage1 {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #111;
+  }
+
+#bannerMessage2 {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 16px;
+  color: #111;
+
+}
+
+#H1 {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 28px;
+  color: #111;
+}

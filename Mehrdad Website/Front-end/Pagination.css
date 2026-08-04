@@ -1,0 +1,127 @@
+
+
+/* @font-face {
+	font-family: "Inter", Arial, sans-serif;;
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap; 
+} */
+
+/* Pagination: Start */
+
+.container-button {
+display: flex;
+justify-content: start;
+}
+
+.outer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center; 
+    align-items: center;
+    width: 200px;
+    height: 200px;
+
+    border: 1px solid white;
+    border-radius: 50%;
+    background-color: rgb(0 0 0 / 0%);
+
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.outer-container:hover {
+    background-color: rgb(255 255 255 / 100%);
+    border: 1px solid #000;
+}
+
+.container-arrow {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+}
+
+.left-arrow {
+fill: white; 
+transform: rotate(180deg);
+}
+
+.arrow-button {
+    background-color: rgb(0 0 0 / 0%);
+    border-color: #fff;
+    box-shadow: none !important;
+    border: 0px;
+}
+
+.arrow-button a {
+    text-decoration: none;
+
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.arrow-button:hover {
+background-color: rgb(0 0 0 / 0%);
+}
+
+.arrow-text {
+    color: white;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 100;
+
+    text-wrap: nowrap;
+
+    transition: color 0.3s ease;
+}
+
+.outer-container:hover .arrow-text,
+.arrow-text:hover {
+    color: #000;
+}
+
+.outer-container:hover .left-arrow,
+left-arrow:hover {
+    fill: #000;
+}
+
+
+/* Pagination: middle */
+
+.container-arrow {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.arrow-button {
+    background-color: rgb(0 0 0 / 0%);
+    border-color: #fff;
+    box-shadow: none !important;
+    border: 0px;
+}
+
+.arrow-button a {
+    text-decoration: none;
+
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.arrow-button:hover {
+background-color: rgb(0 0 0 / 0%);
+}
+
+.arrow-text {
+    color: black;
+    font-family: "Inter", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 100;
+}
+
+.right-arrow {
+    transform: rotate(180deg);
+}
+
+/* Pagination: end */

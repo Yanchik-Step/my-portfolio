@@ -1,0 +1,520 @@
+/* Front Page*/
+
+body.page-id-164  {
+	background-color: var(--main-page-background) !important; 
+}
+
+/* Header */
+
+.page-id-164[data-header*="type-1"] header {
+	position: sticky !important; 
+	top: 0;
+}
+
+h1 {
+	line-height: 1.1 !important;
+	clip-path: inset(100% 0 0 0);
+  animation: revealUp-1 2s ease-in-out forwards;
+}
+
+.page-id-164[data-header*="type-1"] .ct-header [data-row*="middle"] {
+	background: rgb(226, 232, 232, 0.12);
+	backdrop-filter: blur(20px) saturate(100%) !important; 
+	-webkit-backdrop-filter: blur(20px) saturate(100%) !important;
+	border: 1px solid rgb(255, 255, 255, 0.3) !important;
+	box-shadow: 0 0 32px 0 rgb(255, 255, 255, 0.3) inset 0 1 0 rgb(255, 255, 255, 0.2) !important;
+}
+
+.page-id-164 a {
+	color: black !important;
+	font-weight: 200;
+}
+
+[data-menu*=type-2]>ul>li>a:after {
+	height: 1px;
+	transition: width 0.3s ease-in-out !important;
+}
+
+.page-id-164[data-header*="type-1"] .ct-toggle-dropdown-desktop > .ct-icon {
+	fill: black !important;
+}
+
+.page-id-164[data-header*="type-1"] .ct-header [data-id="logo"] .site-title {
+	color: black;
+}
+
+.site-title {
+	font-family: 'Playfair Display', serif;
+	font-weight: 400;
+	font-style: italic !important; 
+}
+
+.sub-menu {
+	border: 0.5px solid white;
+}
+
+.page-id-164[data-header*="type-1"] .sub-menu {
+	background-color: #E2E8E8;
+	border: 1px solid black;
+}
+
+/* Mobile Header */
+
+.page-id-164 .ct-panel-content, .page-id-164 .ct-panel-actions {
+	background: rgb(226, 232, 232, 1) !important;
+	border-left: 1px solid rgb(255, 255, 255, 0.3) !important;
+}
+
+.page-id-164 .ct-toggle-close svg {
+	fill: black !important; 
+}
+
+.page-id-164 .ct-menu-link:active {
+	color: #F2D5A0 !important; 
+}
+
+.page-id-164 .ct-icon { 
+	fill: black;
+}
+.page-id-164 .ct-icon:hover {
+	fill: black;
+}
+
+.mobile-menu a {
+	font-weight: 200;
+}
+
+/* Header END */
+
+
+/* H1s */
+
+.page-id-15 h1, 
+.page-id-5 h1, 
+.page-id-93 h1, 
+.page-id-90 h1, 
+.page-id-86 h1, 
+.page-id-88 h1, 
+.page-id-8 h1, 
+.page-id-10 h1 {
+	font-family: 'PP Hatton', serif;
+	font-weight: 500;
+	font-style: normal;
+	font-size: clamp(1rem, 6.8vw + 1rem, 9.5rem) !important;
+	line-height: 1;
+	
+	padding-top: 32px;
+	flex-wrap: nowrap;
+}
+
+/* H1s end*/
+
+
+.page-id-164 footer {
+	display: none !important; 
+}
+
+.page-id-164 h1 {
+	font-family: 'PP Hatton', serif;
+	font-weight: 500;
+	font-style: normal;
+	font-size: clamp(1rem, 10vw + 1rem, 9.5rem) !important;
+	line-height: 1;
+}
+
+/* Front Page END*/
+
+
+
+/* Portfolio */
+
+.wp-block-columns.alignfull.has-accent-background-color.has-background.is-layout-flex.wp-block-columns-is-layout-flex {
+	margin-bottom: 0px !important;
+	gap: 40px;
+}
+
+.wp-block-cover {
+	position: relative;
+	padding: 0px;
+}
+
+.wp-block-cover__inner-container {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.wp-block-cover .wp-block-cover__inner-container a::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 10;
+}
+
+.wp-block-column.is-layout-flow.wp-block-column-is-layout-flow a {
+	text-decoration: none; 
+}
+
+/* Portfolio END */
+
+
+
+/* Gallery Main Page */
+
+.page-id-164 figure {
+	filter: grayscale(100%);
+  	transition: all 0.3s ease-in 0s !important;
+}
+
+.page-id-164 figure:hover {
+	filter: grayscale(0%);
+}
+
+.page-id-164 .foogallery *,
+.page-id-164 .foogallery *:hover {
+    cursor: default !important;
+}
+
+/* Gallery Main Page END */
+
+
+/* Pages */
+
+.wp-elements-2629b29f5ec00ac974d89ddc05cfb072 
+{
+	margin: 200px 0 0 100px;
+}
+
+#wp-block-themeisle-blocks-advanced-column-f4eb019e {
+	display: flex; 
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.site.grid-container.container.hfeed {
+	max-width: 100%;
+}
+
+#wp-block-themeisle-blocks-advanced-columns-17b59f7d, 
+#wp-block-themeisle-blocks-advanced-columns-6332cda1 {
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	margin: 0px;
+	height: 100vh;
+}
+
+@media (min-width: 600px) {
+  .wp-block-gallery.has-nested-images.columns-default figure.wp-block-image:not(#individual-image):first-child:nth-last-child(2),
+  .wp-block-gallery.has-nested-images.columns-default figure.wp-block-image:not(#individual-image):first-child:nth-last-child(2) ~ figure.wp-block-image:not(#individual-image) {
+    width: 100% !important;
+    flex-basis: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+.wp-block-gallery.has-nested-images figure.wp-block-image:not(#individual-image) {
+	width: 100% !important;
+    flex-basis: 100% !important;
+    max-width: 100% !important;
+}
+
+/* Pages * END/
+
+
+
+/* Cinematography */
+
+.innerblocks-wrap {
+	gap: 20px
+}
+
+@media (min-width: 768px) {
+	#wp-block-themeisle-blocks-advanced-column-6725b4b3 {
+		order: 2;
+	}
+	#wp-block-themeisle-blocks-advanced-column-bf6053f3 {
+		order: 1;
+	}
+}
+
+@media (max-width: 768px) {
+	.page-id-15 h1 {
+		font-size: clamp(1rem, 6vw + 1rem, 9.5rem) !important;
+	}
+}
+
+/* Cinematography END */
+
+
+
+/* About */
+
+.page-id-8 h2 {
+	font-family: 'PP Hatton', serif;
+	font-weight: 500;
+	font-style: normal;
+	font-size: clamp(1rem, 5vw + 1rem, 9.5rem) !important;
+	line-height: 1;
+}
+
+/* About END */
+
+
+
+/* Contact me */
+
+.page-id-10 h1 {
+	font-family: 'PP Hatton', serif;
+	font-size: clamp(1rem, 2vw + 1rem, 9.5rem) !important;
+	line-height: 1;
+	
+	margin-top: 20px;
+}
+
+/* Contact form */
+
+.wp-block-themeisle-blocks-advanced-column.ticss-a147b5a9 {
+	margin-bottom: 70px;
+	padding: 0 20px 0 20px;
+}
+
+.wp-block-themeisle-blocks-form-input {
+	margin-bottom: 20px !important;
+}
+
+.otter-form-input-label {
+	margin: 0px;
+}
+
+.otter-form-input {
+	padding: 0px !important;
+}
+
+.otter-form-input, .otter-form-textarea-input {
+	border: none !important; 
+	border-bottom: 1px solid rgb(255, 255, 255, 0.2) !important; 
+	border-radius: 0px !important;
+}
+
+.otter-form-textarea-input {
+  resize: vertical !important;
+  overflow: auto !important;
+	
+	height: 40px !important;
+  min-height: 40px !important;
+  max-height: none !important;
+	--theme-form-field-padding: 0px !important;
+	align-content: center;
+}
+
+.has-extra-small-font-size.wp-block-paragraph {
+	color: rgb(255, 255, 255, 0.3);
+}
+
+/* Contact form END */
+
+.wp-block-button__link {
+	border-radius: 0px;
+	background-color: transparent;
+	border: 1px solid rgb(255, 255, 255, .7) !important;
+	
+	padding: 16px 72px 16px 72px !important;
+	font-family:'Playfair Display', serif !important;
+	font-size: 16px !important;
+	font-weight: 400; 
+	font-style: italic;
+}
+
+#wp-block-themeisle-blocks-advanced-columns-f027bdf6 {
+	margin-bottom: px;
+}
+
+.fade-container-2 {
+	position: relative;
+}
+
+.fade-container-2:after {
+	content: "";
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	width: 100%;
+	height: 100px;
+	background: linear-gradient(
+	to bottom,
+	transparent 0%,
+	#0C0C0C 100%);
+	
+	pointer-events: none;
+	z-index: 3;
+}
+
+[type=submit]:hover {
+	background-color: rgb(255, 255, 255, 0.2);
+}
+
+/* Contact me END */
+
+
+/* Pagination */
+
+.outer-container {
+
+border-color: rgb(255 255 255 / .5) !important;
+
+}
+
+@media(min-width: 375px) and (max-width: 767px) {
+	.outer-container {
+	width: 75px !important;
+  height: 75px !important;
+	}
+	
+	.arrow-text {
+		display: none !important;
+	}
+}
+
+/* Pagination END */
+
+
+
+/* Custom footer */
+
+#wp-block-themeisle-blocks-advanced-columns-2f97c173 {
+	margin-top: 80px;
+}
+
+.page-id-10 h3,
+.page-id-15 h3, 
+.page-id-5 h3, 
+.page-id-93 h3, 
+.page-id-90 h3, 
+.page-id-86 h3, 
+.page-id-88 h3, 
+.page-id-8 h3 {
+	font-family: 'PP Hatton', serif;
+	font-size: clamp(1rem, 8vw + 1rem, 9.5rem) !important;
+	line-height: 1;
+	
+	margin: 0 20px 0 20px;
+	padding: 62px 0 24px 0;
+	border-top: 1px solid rgb(255, 255, 255, .1);
+	border-bottom: 1px solid rgb(255, 255, 255, .1);
+}
+
+#wp-block-themeisle-blocks-advanced-column-770f5051, 
+#wp-block-themeisle-blocks-advanced-column-e235cf6f {
+	padding: 60px;
+	border-right: 1px solid rgb(255, 255, 255, .1);
+}
+
+#wp-block-themeisle-blocks-advanced-column-647da313 {
+	padding: 60px;
+}
+
+#wp-block-themeisle-blocks-advanced-column-e235cf6f p {
+	font-family: 'PP Hatton', serif;
+	font-size: clamp(0.5rem, 0.5vw + 1rem, 9.5rem);
+	font-weight: 500;
+	font-style: italic;
+	line-height: 1;
+}
+
+#wp-block-themeisle-blocks-advanced-column-e235cf6f a, 
+#wp-block-themeisle-blocks-advanced-column-770f5051 a {
+	text-decoration: none;
+}
+
+#wp-block-themeisle-blocks-advanced-columns-00dc440f {
+	border-bottom: 1px solid rgb(255, 255, 255, .1);
+	margin-right: 20px;
+	margin-left: 20px;
+}
+
+.ct-footer-copyright {
+	margin: 0px !important;
+}
+
+/* Custom footer END */
+
+
+
+/* Animations */
+
+.reveal-up-1, .reveal-up-2 {
+	clip-path: inset(100% 0 0 0);
+	line-height: 1.1 !important;
+}
+
+.reveal-up-1 {
+	animation: revealUp-1 2s ease-in-out forwards;
+}
+
+.reveal-up-2 {
+	animation: revealUp-2 2s ease-in-out forwards 0.7s;
+}
+
+.wp-block-heading.reveal-up-contacts h1 {
+	clip-path: inset(0 0 0 100%) !important;
+	animation: revealUp-contacts 3s ease-in-out forwards 0.7s !important;
+}
+
+/* Portfolio */
+
+.wp-block-cover {
+	overflow: hidden;
+}
+
+.wp-block-cover__image-background {
+	transition: transform 0.4s ease;
+}
+
+.wp-block-cover:hover .wp-block-cover__image-background {
+	transform: scale(1.05);
+}
+
+.wp-block-cover__background {
+	transition: opacity 0.4s ease;
+}
+
+.wp-block-cover:hover .wp-block-cover__background {
+	opacity: 0.3 !important;
+}
+
+/* Portfolio END */
+
+
+@keyframes revealUp-1 {
+  to {
+    clip-path: inset(0% 0 0 0);
+  } 
+}
+	
+@keyframes revealUp-2 {
+  to {
+    clip-path: inset(0% 0 0 0);
+  }
+}
+
+@keyframes revealUp-contacts {
+	to {
+		clip-path: inset(0 0 0 0%) !important;
+	}
+}
+
+/* Animations END */
+
+@media(max-width: 900px) {
+	#wp-block-themeisle-blocks-advanced-column-770f5051, 
+	#wp-block-themeisle-blocks-advanced-column-e235cf6f {
+		border-right: 0px !important;
+		border-bottom: 1px solid rgb(255, 255, 255, .1) !important;
+	}
+}
+
+:root { 
+	--main-page-background: #E2E8E8;
+}

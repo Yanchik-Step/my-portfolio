@@ -1,0 +1,76 @@
+<div class="background-1 fade-container-1">
+    <h1 class="wp-block-heading ticss-19a1363c has-palette-color-10-color has-text-color custom-fonts">
+        <span class="MEHRDAD reveal-up-1">MEHRDAD</span> 
+        <span class="PHOTOGRAPHY reveal-up-2">PHOTOGRAPHY</span>
+    </h1>
+    <div class="background-image-1"></div>
+</div>
+
+
+<style>
+    .background-1 {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+        width: 100%;
+        height: 100vh;
+        margin-bottom: 0px;
+        background-color: #E2E8E8;
+        overflow: hidden;
+    }
+
+    .custom-fonts {
+        position: relative;             
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;       
+        text-align: center;
+        height: 100%; 
+
+        z-index: 1;
+   }
+
+    .PHOTOGRAPHY {
+        font-weight: 200;
+        line-height: 1;
+        
+        font-size: clamp(0.1rem, 9vw + 1rem, 9.5rem);
+    }
+
+    .background-image-1 {
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+        background-image: url('https://mehrdad-rn.com/wp-content/uploads/2026/07/Untitled-July-29-2026-at-12.10.50-scaled.webp');
+        position: absolute;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        z-index: 2 !important;
+    }
+
+    .fade-container-1 {
+	    position: relative;
+    }
+
+    .fade-container-1:after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        #e2e8e8 100%);
+            
+        pointer-events: none;
+        z-index: 3;
+    }
+</style>

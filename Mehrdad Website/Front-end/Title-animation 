@@ -1,0 +1,22 @@
+document.addEventListener('DOMContentLoaded', function () {
+			const revealEls = document.querySelectorAll('.custom-fonts');
+			console.log('Found elements:', revealEls.length, revealEls);
+
+			const observer = new IntersectionObserver((entries) => {
+				entries.forEach(entry => {
+					console.log('Intersecting:', entry.isIntersecting, 
+						'Ratio:', entry.intersectionRatio,
+						'BoundingRect:', entry.boundingClientRect,
+						'Target:', entry.target);
+					if (entry.isIntersecting) {
+						entry.target.classList.remove('is-visible');
+						void entry.target.offsetWidth;
+						entry.target.classList.add('is-visible');
+					} else {
+						entry.target.classList.remove('is-visible');
+					}
+				});
+			}, { threshold: 0.1 });
+
+			revealEls.forEach(el => observer.observe(el));
+		});

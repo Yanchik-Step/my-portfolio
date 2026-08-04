@@ -1,0 +1,24 @@
+.coffee-button {
+  background-color: #14171C;
+  color: white;
+  padding: 12px 24px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 33px;
+  font-weight: bold;
+}
+
+.coffee-button.loading {
+    opacity: 0.5;
+}
+
+.coffee-button.added {
+    background: green;
+    color: white;
+}
+
+.coffee-button.added::after {
+    content: " ✓";
+}
+
